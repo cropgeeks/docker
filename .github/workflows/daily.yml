@@ -1,4 +1,3 @@
-# Refresh 24/11/2026
 name: Docker (Daily)
 
 # 03:30 UTC daily
@@ -59,7 +58,7 @@ jobs:
       - name: Record run timestamp
         if: always()
         run: |
-          date -u '+%Y-%m-%d %H:%M:%S UTC' >> .github/workflows/runs.log
+          date -u '+%Y-%m-%d %H:%M:%S UTC' >> workflow-runs.log
 
       - name: Commit timestamp
         if: always()
