@@ -4,6 +4,7 @@ channels:
 
 dependencies:
   - blast-legacy=2.2.19
+  - gmap
   - imagemagick
   - r-base
   - r-ggplot2
