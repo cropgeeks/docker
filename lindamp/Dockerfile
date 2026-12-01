@@ -1,4 +1,4 @@
-FROM rockylinux:10
+FROM rockylinux:9
 
 # System dependencies
 RUN dnf -y update && \
@@ -8,6 +8,7 @@ RUN dnf -y update && \
     dnf config-manager --set-enabled crb && \
     dnf -y install \
         httpd \
+		inkscape \
         perl \
         perl-CGI \
         perl-DBI \
