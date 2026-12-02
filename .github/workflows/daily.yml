@@ -36,6 +36,15 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: ghcr.io/cropgeeks/httpd-tls:rocky8
+          
+      # httpd-tls/rocky9
+      - name: Build/push (httpd-tls/rocky9)
+        uses: docker/build-push-action@v7
+        with:
+          context: ./httpd-tls/rocky9
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/cropgeeks/httpd-tls:rocky9
       
       # httpd/rocky8
       - name: build/push (httpd:rocky8)
