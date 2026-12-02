@@ -45,6 +45,15 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: ghcr.io/cropgeeks/httpd:rocky8
+      
+      # httpd/rocky9
+      - name: build/push (httpd:rocky9)
+        uses: docker/build-push-action@v3
+        with:
+          context: httpd/rocky9
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/cropgeeks/httpd:rocky9
 
       # lindamp
       - name: Build/push (lindamp)
