@@ -28,6 +28,15 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
+      # nginx
+      - name: Build/push (nginx)
+        uses: docker/build-push-action@v7
+        with:
+          context: ./nginx
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/cropgeeks/nginx:trixie
+
       # httpd-tls/rocky8
       - name: Build/push (httpd-tls/rocky8)
         uses: docker/build-push-action@v7
